@@ -29,13 +29,13 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
     
-    if (isStorageExist()) {
-        loadDataFromStorage();
-    }
-    
     document.addEventListener(RENDER_EVENT, function() {
         renderBooks();
     });
+
+    if (isStorageExist()) {
+        loadDataFromStorage();
+    }
 });
 
 function addBook() {
