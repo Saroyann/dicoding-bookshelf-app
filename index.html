@@ -8,6 +8,60 @@
     <!-- Impor script kamu di sini -->
     <!-- Lampirkan `defer` jika pemanggilan dilakukan dalam <head> -->
     <script defer src="main.js"></script>
+
+    <style>
+      header {
+        text-align: center;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1em;
+      }
+
+      main > section {
+        box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.274);
+        padding: 3em;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 600px;
+        border-radius: 30px;
+      }
+
+      main > section > h2 {
+        font-size: 2em;
+      }
+
+      main > section > form {
+        font-size: 1.5em;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+      }
+
+      main > section > form > div >input {
+        width: 600px;
+        font-size: 1em;
+        padding: 0.5em;
+        }
+
+        main > section > form > button {
+          padding: 0.5em;
+          font-size: 1em;
+          cursor: pointer;
+        }
+
+        main > section > form > input {
+          width: 600px;
+          padding: 0.5em;
+          font-size: 1em;
+        }
+    </style>
   </head>
   <body>
     <header>
